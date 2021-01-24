@@ -1,3 +1,4 @@
+### 数据库操作
 ```
 ## 创建数据库
 CREATE DATABASE dbtest
@@ -24,4 +25,19 @@ ALTER DATABASE dbtest WITH CONNECTION LIMIT = 20;
 
 ## 删除数据库
 DROP DATABASE dbtest
+```
+
+### 表，主键，外键操作
+```
+## 创建表
+CREATE TABLE public.students
+(
+    id integer,
+    name "char",
+    CONSTRAINT "编号" PRIMARY KEY (id)
+);
+
+## 修改OWNER
+ALTER TABLE public.students
+    OWNER to postgres;
 ```
