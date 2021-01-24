@@ -47,4 +47,7 @@ CREATE TABLE public.students
     CONSTRAINT students_pkey PRIMARY KEY (id),
     CONSTRAINT students_transcripts_fkey FOREIGN KEY (module_id) REFERENCES public.transcripts (id)
 )
+
+## 修改列的属性为UNIQUE
+ALTER TABLE public.students ADD CONSTRAINT students_id_unique UNIQUE (id);
 ```
