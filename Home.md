@@ -1,0 +1,1 @@
+Welcome to NUS CS2102 Database Systems Notes!
