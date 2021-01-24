@@ -29,15 +29,28 @@ DROP DATABASE dbtest
 
 ### 表，主键，外键操作
 ```
-## 创建表
+## 创建students表
 CREATE TABLE public.students
 (
-    id integer,
+    id integer NOT NULL,
     name "char",
-    CONSTRAINT "编号" PRIMARY KEY (id)
-);
+    module_id integer,
+    CONSTRAINT students_pkey PRIMARY KEY (id)
+)
 
 ## 修改OWNER
 ALTER TABLE public.students
+    OWNER to postgres;
+
+## 创建transcripts表
+CREATE TABLE public.transcripts
+(
+    id integer NOT NULL,
+    module "char",
+    score integer,
+    CONSTRAINT transcripts_pkey PRIMARY KEY (id)
+)
+
+ALTER TABLE public.transcripts
     OWNER to postgres;
 ```
