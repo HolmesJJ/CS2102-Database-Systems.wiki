@@ -87,7 +87,7 @@ ALTER TABLE all_students ALTER COLUMN description DROP NOT NULL;
 
 -- 添加外键约束
 ALTER TABLE all_students ADD CONSTRAINT students_transcripts_fkey 
-FOREIGN KEY (module_id) REFERENCES public.transcripts (id);
+FOREIGN KEY (module_id) REFERENCES transcripts (id);
 
 -- 删除外键约束
 ALTER TABLE all_students DROP CONSTRAINT students_transcripts_fkey;
