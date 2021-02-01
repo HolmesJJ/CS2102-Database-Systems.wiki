@@ -1,5 +1,6 @@
 ### 命令行控制
-* psql 登录PostgreSQL<br>
+* sudo su postgres登录PostgreSQL<br>
+* psql 进入PostgreSQL<br>
 * \l 查看当前数据库<br>
 * \q 退出控制台<br>
 
