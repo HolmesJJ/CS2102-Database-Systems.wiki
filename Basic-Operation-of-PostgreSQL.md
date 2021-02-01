@@ -54,7 +54,34 @@ CREATE TABLE public.students
     CONSTRAINT students_pkey PRIMARY KEY (id),
     CONSTRAINT students_transcripts_fkey FOREIGN KEY (module_id) REFERENCES public.transcripts (id)
 )
+```
 
-## 修改列的属性为UNIQUE
+## 修改数据库属性
+```
+-- 修改列属性
 ALTER TABLE public.students ADD CONSTRAINT students_id_unique UNIQUE (id);
+
+-- 修改表名
+ALTER TABLE students RENAME TO all_students;
+
+-- 添加列
+ALTER TABLE all_students ADD COLUMN description text;
+
+-- 添加列和约束类型
+ALTER TABLE all_students ADD COLUMN description text NOT NULL;
+
+-- 修改列的类型
+ALTER TABLE all_students ALTER COLUMN name TYPE text;
+
+-- 修改列的名
+ALTER TABLE all_students RENAME name TO full_name;
+
+-- 修改列的约束类型
+ALTER TABLE all_students ALTER COLUMN full_name SET NOT NULL;
+
+-- 移除列
+ALTER TABLE all_students DROP description;
+
+-- 移除约束类型
+ALTER TABLE all_students ALTER COLUMN description DROP NOT NULL;
 ```
