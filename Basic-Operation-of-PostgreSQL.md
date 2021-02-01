@@ -91,4 +91,7 @@ FOREIGN KEY (module_id) REFERENCES transcripts (id);
 
 -- 删除外键约束
 ALTER TABLE all_students DROP CONSTRAINT students_transcripts_fkey;
+
+-- 删除多个表
+DROP TABLE IF EXISTS test1, test2;
 ```
