@@ -1,5 +1,10 @@
 [Ubuntu安装PostgreSQL](https://www.postgresql.org/download/linux/ubuntu/)
 
+查看PostgreSQL版本
+```
+psql --version
+```
+
 安装扩展组件
 ```
 sudo apt install postgresql postgresql-contrib 
